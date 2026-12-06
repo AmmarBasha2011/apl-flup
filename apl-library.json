@@ -1,0 +1,20 @@
+{
+  "name": "flup",
+  "package": "flup",
+  "version": "1.0.0",
+  "title": "مكتبة flup — مكتبة flup للغة APL للغة APL",
+  "description": "مكتبة flup للغة APL. كلمات عربية للغة APL تلف حزمة flup.",
+  "entry": "flup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flup"
+}
