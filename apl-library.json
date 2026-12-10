@@ -3,7 +3,7 @@
  "package": "flup",
  "version": "1.0.0",
  "title": "مكتبة flup للغة APL",
- "description": "مكتبة flup للغة APL. كلمات عربية للغة APL تلف حزمة flup.",
+ "description": "خوادم WSGI جاهزة بأسماء عربية: خادم AJP وتشغيله.",
  "entry": "flup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
